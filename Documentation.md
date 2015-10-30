@@ -439,6 +439,7 @@ URL 的第一段是 "product" ，第二段是数字时，将重定向到 "catalo
 {
     return 'catalog/product_edit/' . strtolower($product_type) . '/' . $id;
 },
+```
 
 ---
 

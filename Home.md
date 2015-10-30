@@ -18,7 +18,7 @@
    * [使用须知](https://github.com/kokororin/KotoriFramework/wiki/URL#%E4%BD%BF%E7%94%A8%E9%A1%BB%E7%9F%A5)
    * [服务器配置](https://github.com/kokororin/KotoriFramework/wiki/URL#%E6%9C%8D%E5%8A%A1%E5%99%A8%E9%85%8D%E7%BD%AE)
    * [URL格式](https://github.com/kokororin/KotoriFramework/wiki/URL#url%E6%A0%BC%E5%BC%8F)
-- [控制器](https://github.com/shadowsocks/shadowsocks/wiki/Ports-and-Clients)
+- [控制器](https://github.com/kokororin/KotoriFramework/wiki/Controller)
    * [什么是控制器？](https://github.com/kokororin/KotoriFramework/wiki/Controller#%E4%BB%80%E4%B9%88%E6%98%AF%E6%8E%A7%E5%88%B6%E5%99%A8)
    * [让我们试试看：Hello World！](https://github.com/kokororin/KotoriFramework/wiki/Controller#%E8%AE%A9%E6%88%91%E4%BB%AC%E8%AF%95%E8%AF%95%E7%9C%8Bhello-world)
    * [通过 URI 分段向你的方法传递参数](https://github.com/kokororin/KotoriFramework/wiki/Controller#%E9%80%9A%E8%BF%87-uri-%E5%88%86%E6%AE%B5%E5%90%91%E4%BD%A0%E7%9A%84%E6%96%B9%E6%B3%95%E4%BC%A0%E9%80%92%E5%8F%82%E6%95%B0)

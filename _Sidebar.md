@@ -2,7 +2,7 @@
 - [基础](https://github.com/kokororin/KotoriFramework/wiki/Basics)
 - [配置](https://github.com/kokororin/KotoriFramework/wiki/Configuration)
 - [URL](https://github.com/kokororin/KotoriFramework/wiki/URL)
-- [控制器](https://github.com/shadowsocks/shadowsocks/wiki/Ports-and-Clients)
+- [控制器](https://github.com/kokororin/KotoriFramework/wiki/Controller)
 - [视图](https://github.com/kokororin/KotoriFramework/wiki/View)
 - [系统常量](https://github.com/kokororin/KotoriFramework/wiki/Constant)
 - [路由](https://github.com/kokororin/KotoriFramework/wiki/Router)

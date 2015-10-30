@@ -1,1 +1,1 @@
-Welcome to the KotoriFramework wiki!
+# KotoriFramework使用手册

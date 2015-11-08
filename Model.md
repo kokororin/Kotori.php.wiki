@@ -29,7 +29,7 @@ class BlogModel extends Model {
 
 模型类的基本原型如下:
 ```php
-class {Modelname}Model extends CI_Model {
+class {Modelname}Model extends Model {
 
     public function __construct()
     {

@@ -14,12 +14,12 @@ display方法可以接受1个或0个参数。当没有参数时，则默认使�
 
 ```php
 class IndexController extends Controller { 
-    public function indexAction(){
-        $this->assign('var', 'hello Kotori'); //给模板变量赋值
-        $this->display();           //使用View/Index/index.html作为模板
+    public function index(){
+        $this->view->assign('var', 'hello Kotori'); //给模板变量赋值
+        $this->view->display();           //使用View/Index/index.html作为模板
     }
-    public function TestAction(){
-        $this->display('fuck/test');    //使用View/fuck/test.html作为模板
+    public function test(){
+        $this->view->display('fuck/test');    //使用View/fuck/test.html作为模板
     }
 }
 ```
@@ -36,7 +36,7 @@ class IndexController extends Controller {
 我们需要在主页面中引入该头部模板：
 ```php
 <html>
-<?php View::need('Public/header', $data); ?>
+<?php $this->need('Public/header', $data); ?>
 <body>
     ...
 ```

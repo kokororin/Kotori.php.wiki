@@ -43,10 +43,15 @@ class {Modelname}Model extends CI_Model {
 ### 加载模型
 你的模型一般会在你的 控制器 的方法中加载并调用， 你可以使用下面的方法来加载模型:
 
-```$this->BlogModel->doSomeThing();```
+```
+$this->BlogModel->doSomeThing();
+```
+
 
 这里是一个例子，该控制器加载一个模型，并处理一个视图:
 
+
+```php
 class BlogController extends Controller {
 
     public function blog()
@@ -56,3 +61,4 @@ class BlogController extends Controller {
         $this->view->display();       
     }
 }
+```

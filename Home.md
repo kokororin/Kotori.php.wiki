@@ -14,10 +14,12 @@
 - [配置](https://github.com/kokororin/KotoriFramework/wiki/Configuration)
    * [配置加载](https://github.com/kokororin/KotoriFramework/wiki/Configuration#%E9%85%8D%E7%BD%AE%E5%8A%A0%E8%BD%BD)
    * [读取配置](https://github.com/kokororin/KotoriFramework/wiki/Configuration#%E8%AF%BB%E5%8F%96%E9%85%8D%E7%BD%AE)
+
 - [URL](https://github.com/kokororin/KotoriFramework/wiki/URL)
    * [使用须知](https://github.com/kokororin/KotoriFramework/wiki/URL#%E4%BD%BF%E7%94%A8%E9%A1%BB%E7%9F%A5)
    * [服务器配置](https://github.com/kokororin/KotoriFramework/wiki/URL#%E6%9C%8D%E5%8A%A1%E5%99%A8%E9%85%8D%E7%BD%AE)
    * [URL格式](https://github.com/kokororin/KotoriFramework/wiki/URL#url%E6%A0%BC%E5%BC%8F)
+
 - [控制器](https://github.com/kokororin/KotoriFramework/wiki/Controller)
    * [什么是控制器？](https://github.com/kokororin/KotoriFramework/wiki/Controller#%E4%BB%80%E4%B9%88%E6%98%AF%E6%8E%A7%E5%88%B6%E5%99%A8)
    * [让我们试试看：Hello World！](https://github.com/kokororin/KotoriFramework/wiki/Controller#%E8%AE%A9%E6%88%91%E4%BB%AC%E8%AF%95%E8%AF%95%E7%9C%8Bhello-world)
@@ -28,15 +30,24 @@
    * [接受安全的变量](https://github.com/kokororin/KotoriFramework/wiki/Controller#%E6%8E%A5%E5%8F%97%E5%AE%89%E5%85%A8%E7%9A%84%E5%8F%98%E9%87%8F)
    * [控制器间相互调用](https://github.com/kokororin/KotoriFramework/wiki/Controller#%E6%8E%A7%E5%88%B6%E5%99%A8%E9%97%B4%E7%9B%B8%E4%BA%92%E8%B0%83%E7%94%A8)
    * [错误页面](https://github.com/kokororin/KotoriFramework/wiki/Controller#%E9%94%99%E8%AF%AF%E9%A1%B5%E9%9D%A2)
+
+- [模型](https://github.com/kokororin/KotoriFramework/wiki/Model)
+   * [什么是模型？](https://github.com/kokororin/KotoriFramework/wiki/Model#%E4%BB%80%E4%B9%88%E6%98%AF%E6%A8%A1%E5%9E%8B)
+   * [剖析模型](https://github.com/kokororin/KotoriFramework/wiki/Model#%E5%89%96%E6%9E%90%E6%A8%A1%E5%9E%8B)
+   * [加载模型](https://github.com/kokororin/KotoriFramework/wiki/Model#%E5%8A%A0%E8%BD%BD%E6%A8%A1%E5%9E%8BF)
+
 - [视图](https://github.com/kokororin/KotoriFramework/wiki/View)
    * [渲染](https://github.com/kokororin/KotoriFramework/wiki/View#%E6%B8%B2%E6%9F%93)
    * [继承](https://github.com/kokororin/KotoriFramework/wiki/View#%E7%BB%A7%E6%89%BF)
+
 - [系统常量](https://github.com/kokororin/KotoriFramework/wiki/Constant)
+
 - [路由](https://github.com/kokororin/KotoriFramework/wiki/Router)
    * [什么是路由](https://github.com/kokororin/KotoriFramework/wiki/Router#%E4%BB%80%E4%B9%88%E6%98%AF%E8%B7%AF%E7%94%B1)
    * [设置你自己的路由规则](https://github.com/kokororin/KotoriFramework/wiki/Router#%E8%AE%BE%E7%BD%AE%E4%BD%A0%E8%87%AA%E5%B7%B1%E7%9A%84%E8%B7%AF%E7%94%B1%E8%A7%84%E5%88%99)
    * [例子](https://github.com/kokororin/KotoriFramework/wiki/Router#%E4%BE%8B%E5%AD%90)
    * [回调函数](https://github.com/kokororin/KotoriFramework/wiki/Router#%E5%9B%9E%E8%B0%83%E5%87%BD%E6%95%B0)
+
 - [高级功能](https://github.com/kokororin/KotoriFramework/wiki/Advanced)
    * [自动加载](https://github.com/kokororin/KotoriFramework/wiki/Advanced#%E8%87%AA%E5%8A%A8%E5%8A%A0%E8%BD%BD)
    * [日志记录](https://github.com/kokororin/KotoriFramework/wiki/Advanced#%E6%97%A5%E5%BF%97%E8%AE%B0%E5%BD%95)

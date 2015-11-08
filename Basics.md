@@ -1,7 +1,7 @@
 ## 基础
 
 ### 简介
-本框架是一个Controller-View框架，非MVC框架，部分代码来源于ThinkPHP和codeigniter。本文档使您快速熟悉本框架。
+本框架是一个典型的MVC框架，部分代码来源于ThinkPHP和codeigniter。本文档使您快速熟悉本框架。
 KotoriFramework无需任何安装，直接拷贝到你的电脑或者服务器的WEB运行目录下面即可。
 
 ### 环境要求

@@ -40,6 +40,8 @@
    * [渲染](https://github.com/kokororin/KotoriFramework/wiki/View#%E6%B8%B2%E6%9F%93)
    * [继承](https://github.com/kokororin/KotoriFramework/wiki/View#%E7%BB%A7%E6%89%BF)
 
+- [数据库](https://github.com/kokororin/KotoriFramework/wiki/Database)
+
 - [系统常量](https://github.com/kokororin/KotoriFramework/wiki/Constant)
 
 - [路由](https://github.com/kokororin/KotoriFramework/wiki/Router)

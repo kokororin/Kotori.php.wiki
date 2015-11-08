@@ -99,7 +99,7 @@ class ProductsController extends Controller {
 
 传给函数的 URI 段参数可以是一个字符串，也可以是个数组，下面是字符串的例子:
 ```
-echo Route::url('News/local/123');
+$this->route->url('News/local/123');
 ```
 上例将返回类似于：
 ```
@@ -108,10 +108,8 @@ http://example.com/News/local/123
 
 下面是使用数组的例子:
 ```
-echo Route::url(array('news', 'local', '123'));
+echo $this->route->url(array('news', 'local', '123'));
 ```
-
-
 
 ### AJAX返回
 
@@ -122,7 +120,7 @@ echo Route::url(array('news', 'local', '123'));
 ```php
 $array['name'] = 'MahuaTeng';
 $array['length'] = 1;
-Response::throwJson($array);
+$this->response->throwJson($array);
 ```
 
 ### 跳转
@@ -132,7 +130,7 @@ Response::throwJson($array);
 调用示例：
 
 ```php
-Response::redirect('http://www.qq.com',true);//跳转到马化腾首页
+$this->response->redirect('http://www.qq.com',true);//跳转到马化腾首页
 //根据第二个参数来判断是301还是302跳转
 ```
 
@@ -143,15 +141,17 @@ Response::redirect('http://www.qq.com',true);//跳转到马化腾首页
 示例：
 
 ```php
-    $id    =  Request::input('get.id'); // 获取get变量
-    $name  =  Request::input('post.name');  // 获取post变量
-    $value =  Request::input('session.var'); // 获取session变量
-    $name  =  Request::input('cookie.name'); //获取cookie变量
-    $file  =  Request::input('server.PHP_SELF'); // 获取server变量
-    $get   =  Request::input('get.') //获取$_GET数组
+    $id    =  $this->request->input('get.id'); // 获取get变量
+    $name  =  $this->request->input('post.name');  // 获取post变量
+    $value =  $this->request->input('session.var'); // 获取session变量
+    $name  =  $this->request->input('cookie.name'); //获取cookie变量
+    $file  =  $this->request->input('server.PHP_SELF'); // 获取server变量
+    $get   =  $this->request->input('get.') //获取$_GET数组
 ```
 
 ### 控制器间相互调用
+
+不建议采用这种方式，因为这不符合MVC规范。
 
 比如BlogController中：
 ```php
@@ -165,7 +165,7 @@ Response::redirect('http://www.qq.com',true);//跳转到马化腾首页
 ```php
    public function index()
    {
-       Route::controller('Blog')->show();
+       $this->route->controller('Blog')->show();
    }
 ```
 

@@ -17,15 +17,26 @@ RewriteRule ^(.*)$ index.php [L,E=PATH_INFO:$1]
 </IfModule>
 ```
 Nginx配置：
-
-建议直接使用QUERY_STRING模式或者开启PATH_INFO功能。
-
+```
+location / {
+        try_files $uri @rewrite;
+    }
+location @rewrite {
+        set $static 0;
+        if  ($uri ~ \.(css|js|jpg|jpeg|png|gif|ico|woff|eot|svg|css\.map|min\.map)$) {
+            set $static 1;
+        }
+        if ($static = 0) {
+            rewrite ^/(.*)$ /index.php?s=/$1;
+        }
+    }
+```
 
 ### URL格式
 
-入口文件是应用的单一入口，对应用的所有请求都定向到应用入口文件，系统会从URL参数中解析当前请求的模块、控制器和操作，以下带有(?)表示的是QUERY_STRING模式，不带(?)则是PATH_INFO模式，默认采用的是QUERT_STRING模式，保证最高兼容性。
+入口文件是应用的单一入口，对应用的所有请求都定向到应用入口文件，系统会从URL参数中解析当前请求的模块、控制器和操作，默认采用的是QUERT_STRING模式，保证最高兼容性。
 
-> http://example.com/?控制器/操作(/参数值)  QUERY_STRING模式
+> http://example.com/index.php?route=控制器/操作(/参数值)  QUERY_STRING模式
 > http://example.com/控制器/操作(参数值)   PATH_INFO模式
 
 **本文档以下默认采用PATH_INFO模式进行解释，不再阐述QUERY_STRING模式。**

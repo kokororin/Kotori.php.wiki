@@ -27,9 +27,14 @@ location @rewrite {
             set $static 1;
         }
         if ($static = 0) {
-            rewrite ^/(.*)$ /index.php?s=/$1;
+            rewrite ^/(.*)$ /index.php?route=/$1;
         }
     }
+```
+SAE配置：
+```
+handle:
+- rewrite: if(!is_dir() && !is_file() && path~"^(.*)$") goto "/index.php/$1"
 ```
 
 ### URL格式
@@ -37,7 +42,7 @@ location @rewrite {
 入口文件是应用的单一入口，对应用的所有请求都定向到应用入口文件，系统会从URL参数中解析当前请求的模块、控制器和操作，默认采用的是QUERT_STRING模式，保证最高兼容性。
 
 > http://example.com/index.php?route=控制器/操作(/参数值)  QUERY_STRING模式
-> http://example.com/控制器/操作(参数值)   PATH_INFO模式
+> http://example.com/控制器/操作(/参数值)   PATH_INFO模式
 
 **本文档以下默认采用PATH_INFO模式进行解释，不再阐述QUERY_STRING模式。**
 

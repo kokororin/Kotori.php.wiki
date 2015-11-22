@@ -17,7 +17,7 @@ http://example.com/Blog/
 接下来你会看到如何创建一个简单的控制器，打开你的文本编辑器，新建一个文件 Blog.php ， 然后放入以下代码:
 
 ```php
-class BlogController extends Controller {
+class BlogController extends Kotori_Controller {
 
     public function index()
     {
@@ -46,7 +46,7 @@ URI 中的第二段用于决定调用控制器中的哪个方法。
 让我们试一下，向你的控制器添加一个新的方法:
 
 ```php
-class BlogController extends Controller {
+class BlogController extends Kotori_Controller {
 
     public function index()
     {
@@ -76,7 +76,7 @@ http://example.com/Products/shoes/sandals/123
 你的方法将会收到第三段和第四段两个参数（"sandals" 和 "123"）:
 
 ```php
-class ProductsController extends Controller {
+class ProductsController extends Kotori_Controller {
 
     public function shoes($sandals, $id)
     {

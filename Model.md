@@ -29,7 +29,7 @@ class BlogModel extends Model {
 
 模型类的基本原型如下:
 ```php
-class {Modelname}Model extends Model {
+class {Modelname}Model extends Kotori_Model {
 
     public function __construct()
     {
@@ -52,7 +52,7 @@ $this->BlogModel->doSomeThing();
 
 
 ```php
-class BlogController extends Controller {
+class BlogController extends Kotori_Controller {
 
     public function blog()
     {

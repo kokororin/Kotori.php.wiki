@@ -15,7 +15,7 @@ http://example.com/product/3/
 http://example.com/product/4/
 ```
 
-URL 的第二段通常表示方法的名称，但在上面的例子中，第二段是一个商品 ID ， 为了实现这一点，KotoriFramework 允许你重新定义 URL 的处理流程。
+URL 的第二段通常表示方法的名称，但在上面的例子中，第二段是一个商品 ID ， 为了实现这一点，Kotori.php 允许你重新定义 URL 的处理流程。
 
 
 ### 设置你自己的路由规则

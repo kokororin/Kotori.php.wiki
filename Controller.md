@@ -9,7 +9,7 @@
 ```
 http://example.com/Blog/
 ```
-上例中，KotoriFramework 将会尝试查询一个名为 BlogController.php 的控制器并加载它。
+上例中，Kotori.php 将会尝试查询一个名为 BlogController.php 的控制器并加载它。
 
 **当控制器的名称和 URI 的第一段匹配上时，它将会被加载。**
 

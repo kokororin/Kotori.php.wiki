@@ -2,11 +2,11 @@
 
 ### 配置加载
 
-项目配置需要在入口文件传递给KotoriFramework，目前支持的配置如下：
+项目配置需要在入口文件传递给Kotori.php，目前支持的配置如下：
 （以下列出的是所有配置项，无需全部填写，部分配置项带有默认值，如果您的要求不高，只需修改clone下来的index.php中已有的配置即可。）
 
 ```php
-require './Kotori.class.php';
+require './Kotori.php';
 Kotori::run(array(
     'APP_DEBUG' => false,//开发模式
     'APP_PATH' => './App/', //项目目录

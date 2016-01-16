@@ -174,3 +174,5 @@ $this->response->redirect('http://www.qq.com',true);//跳转到马化腾首页
 
 当你的系统发生错误时，将输出错误页面。
 如果你打开了APP_DEBUG模式，将在视图右下角现实Trace信息，方便进行错误、SQL调试。
+如果你需要自定义错误模板，请参照View/Public/error.html自行修改。
+需要注意的是关闭APP_DEBUG后将不再显示错误信息。

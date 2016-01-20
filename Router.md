@@ -64,3 +64,17 @@ URL 的第一段是 "product" ，第二段是数字时，将重定向到 "catalo
 ```
 
 
+### 在路由中使用 HTTP 动词
+
+还可以在你的路由规则中使用 HTTP 动词（请求方法），当你在创建 RESTful 应用时特别有用。 你可以使用标准的 HTTP 动词（GET、PUT、POST、DELETE、PATCH），也可以使用自定义的动词 （例如：PURGE），不区分大小写。你需要做的就是在路由数组后面再加一个键，键名为 HTTP 动词。例如:
+
+```
+'products'     => array(
+   'put'  => 'Index/insert',
+),
+```
+
+上例中，当发送 PUT 请求到 "products" 这个 URI 时，将会调用 Index::insert() 方法。
+
+当然，使用 HTTP 动词是可选的。
+

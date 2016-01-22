@@ -17,8 +17,8 @@ Kotori::run(array(
     'DB_NAME' => 'typecho',//数据库名
     'DB_PORT' => 3306,//数据库端口
     'DB_CHARSET' => 'utf8',//数据库收集类型
-    'USE_SESSION' => true,//全局SESSSION配置
     'URL_MODE' => 'QUERY_STRING',//默认URL模式为QUERY_STRING
+    'ERROR_TPL' => 'Public/error',//自定义错误页模板
 ));
 ```
 

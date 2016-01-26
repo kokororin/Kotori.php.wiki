@@ -7,19 +7,22 @@
 
 ```php
 require './Kotori.php';
-Kotori::run(array(
-    'APP_DEBUG' => false,//开发模式
-    'APP_PATH' => './App/', //项目目录
-    'DB_TYPE' => 'mysql',//数据库类型 必须指定，没有的话默认不启用数据库
-    'DB_HOST' => '127.0.0.1',//数据库主机
-    'DB_USER' => 'root',//数据库用户名
-    'DB_PWD' => 'root',//数据库密码
-    'DB_NAME' => 'typecho',//数据库名
-    'DB_PORT' => 3306,//数据库端口
-    'DB_CHARSET' => 'utf8',//数据库收集类型
-    'URL_MODE' => 'QUERY_STRING',//默认URL模式为QUERY_STRING
-    'ERROR_TPL' => 'Public/error',//自定义错误页模板
-));
+
+$app = new Kotori();
+
+$app->set('APP_DEBUG', true); //开发模式
+$app->set('APP_PATH', './App/'); //项目目录
+$app->set('DB_TYPE', 'mysql'); //数据库类型 必须指定，没有的话默认不启用数据库
+$app->set('DB_HOST', '127.0.0.1'); //数据库主机
+$app->set('DB_USER', 'root'); //数据库用户名
+$app->set('DB_PWD', 'root'); //数据库密码
+$app->set('DB_NAME', 'test'); //数据库名
+$app->set('DB_PORT', 3306); //数据库端口
+$app->set('DB_CHARSET', 'utf8'); //数据库收集类型
+$app->set('URL_MODE', 'QUERY_STRING'); //默认URL模式为QUERY_STRING
+$app->set('ERROR_TPL', 'Public/error'); //自定义错误页模板
+
+$app->run();
 ```
 
 ### 读取配置

@@ -149,27 +149,6 @@ $this->response->redirect('http://www.qq.com',true);//跳转到马化腾首页
     $get   =  $this->request->input('get.') //获取$_GET数组
 ```
 
-### 控制器间相互调用
-
-不建议采用这种方式，因为这不符合MVC规范。
-
-比如BlogController中：
-```php
-   public function show()
-   {
-       echo 'test';
-   }
-```
-
-接下来我们在IndexController中调用它：
-```php
-   public function index()
-   {
-       $this->route->controller('Blog')->show();
-   }
-```
-
-
 ### 错误页面
 
 当你的系统发生错误时，将输出错误页面。

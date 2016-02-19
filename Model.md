@@ -25,11 +25,11 @@ class Blog extends Model {
 }
 ```
 ### 剖析模型
-模型类位于你的 app/models 目录下。
+模型类位于你的 app/models 目录下。具体文件名为{Modelname}_model
 
 模型类的基本原型如下:
 ```php
-class {Modelname} extends Kotori_Model {
+class {Modelname}_model extends Kotori_Model {
 
     public function __construct()
     {
@@ -38,7 +38,7 @@ class {Modelname} extends Kotori_Model {
 
 }
 ```
-其中，{Modelname} 是类的名字，确保你的类**继承**Model 基类。
+其中，{Modelname}_model 是类的名字，确保你的类**继承**Kotori_Model 基类。
 
 ### 加载模型
 你的模型一般会在你的 控制器 的方法中加载并调用， 你可以使用下面的方法来加载模型:

@@ -6,7 +6,7 @@
 
 模型是专门用来和数据库打交道的 PHP 类。例如，假设你要写一个博客，那么你应该会有一个用于插入、更新以及获取博客数据的模型类。 这里是一个模型类的例子:
 ```php
-class BlogModel extends Model {
+class Blog extends Model {
 
     public $title;
     public $content;
@@ -25,11 +25,11 @@ class BlogModel extends Model {
 }
 ```
 ### 剖析模型
-模型类位于你的 App/Model 目录下。
+模型类位于你的 app/models 目录下。
 
 模型类的基本原型如下:
 ```php
-class {Modelname}Model extends Kotori_Model {
+class {Modelname} extends Kotori_Model {
 
     public function __construct()
     {
@@ -44,7 +44,7 @@ class {Modelname}Model extends Kotori_Model {
 你的模型一般会在你的 控制器 的方法中加载并调用， 你可以使用下面的方法来加载模型:
 
 ```
-$this->BlogModel->doSomeThing();
+$this->model->Blog->doSomeThing();
 ```
 
 
@@ -52,11 +52,11 @@ $this->BlogModel->doSomeThing();
 
 
 ```php
-class BlogController extends Kotori_Controller {
+class Blog extends Kotori_Controller {
 
     public function blog()
     {
-        $user_list = $this->BlogModel->getUsers();
+        $user_list = $this->model->Blog->getUsers();
         $this->view->assign('list',$user_list);
         $this->view->display();       
     }

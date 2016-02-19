@@ -1,7 +1,7 @@
 ## 基础
 
 ### 简介
-本框架是一个典型的MVC框架，部分代码来源于ThinkPHP和codeigniter。本文档使您快速熟悉本框架。
+本框架是一个典型的MVC框架，部分代码来源于ThinkPHP和CodeIgniter。本文档使您快速熟悉本框架。
 Kotori.php无需任何安装，直接拷贝到你的电脑或者服务器的WEB运行目录下面即可。
 
 ### 环境要求
@@ -22,20 +22,8 @@ PHP 5.2-7，推荐使用PHP 5.5-5.6。
 
 > htdocs  WEB部署目录（或者子目录）  
 > ├─index.php         入口文件  
-> ├─App                应用目录  
-> └─Kotori.class.php  核心文件  
-
-### 开发规范
-
-* 类文件都是以.class.php为后缀（这里是指的Kotori.php内部使用的类库文件，不代表外部加载的类库文件），使用驼峰法命名，并且首字母大写，例如 DbMysql.class.php；
-* 确保文件的命名和调用大小写一致，是由于在类Unix系统上面，对大小写是敏感的；
-* 类名和文件名一致（包括上面说的大小写一致），例如 UserController类的文件命名是UserController.class.php， InfoModel类的文件名是InfoModel.class.php， 并且不同的类库的类命名有一定的规范；
-* 函数的命名使用小写字母和下划线的方式，例如 get_client_ip；
-* 方法的命名使用驼峰法，并且首字母小写或者使用下划线“_”，例如 getUserName，_parseType，通常下划线开头的方法属于私有方法；
-* 属性的命名使用驼峰法，并且首字母小写或者使用下划线“_”，例如 tableName、_instance，通常下划线开头的属性属于私有属性；
-* 以双下划线“__”打头的函数或方法作为魔法方法，例如 __call 和 __autoload；
-* 常量以大写字母和下划线命名，例如 HAS_ONE和 MANY_TO_MANY；
-* 数据表和字段采用小写加下划线方式命名，并注意字段名不要以下划线开头，例如 test_user 表和 user_name字段是正确写法，类似 _username 这样的字段是不合规范的。
+> ├─app               应用目录  
+> └─Kotori.php        核心文件  
 
 ### 开发建议
 

@@ -9,7 +9,7 @@
 ```
 http://example.com/Blog/
 ```
-上例中，Kotori.php 将会尝试查询一个名为 BlogController.php 的控制器并加载它。
+上例中，Kotori.php 将会尝试查询一个名为 Blog.php 的控制器并加载它。
 
 **当控制器的名称和 URI 的第一段匹配上时，它将会被加载。**
 
@@ -17,7 +17,7 @@ http://example.com/Blog/
 接下来你会看到如何创建一个简单的控制器，打开你的文本编辑器，新建一个文件 Blog.php ， 然后放入以下代码:
 
 ```php
-class BlogController extends Kotori_Controller {
+class Blog extends Kotori_Controller {
 
     public function index()
     {
@@ -25,7 +25,7 @@ class BlogController extends Kotori_Controller {
     }
 }
 ```
-然后将文件保存到 App/Controller 目录下。
+然后将文件保存到 app/controllers 目录下。
 
 现在使用类似下面的 URL 来访问你的站点:
 
@@ -46,7 +46,7 @@ URI 中的第二段用于决定调用控制器中的哪个方法。
 让我们试一下，向你的控制器添加一个新的方法:
 
 ```php
-class BlogController extends Kotori_Controller {
+class Blog extends Kotori_Controller {
 
     public function index()
     {
@@ -76,7 +76,7 @@ http://example.com/Products/shoes/sandals/123
 你的方法将会收到第三段和第四段两个参数（"sandals" 和 "123"）:
 
 ```php
-class ProductsController extends Kotori_Controller {
+class Products extends Kotori_Controller {
 
     public function shoes($sandals, $id)
     {
@@ -153,5 +153,5 @@ $this->response->redirect('http://www.qq.com',true);//跳转到马化腾首页
 
 当你的系统发生错误时，将输出错误页面。
 如果你打开了APP_DEBUG模式，将在视图右下角现实Trace信息，方便进行错误、SQL调试。
-如果你需要自定义错误模板，请参照View/Public/error.html自行修改。
+如果你需要自定义错误模板，请参照views/Public/error.html自行修改。
 需要注意的是关闭APP_DEBUG后将不再显示错误信息。

@@ -27,7 +27,7 @@ location @rewrite {
             set $static 1;
         }
         if ($static = 0) {
-            rewrite ^/(.*)$ /index.php?_i=/$1;
+            rewrite ^/(.*)$ /index.php?_i=$1;
         }
     }
 ```

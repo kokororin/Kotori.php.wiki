@@ -156,7 +156,6 @@ $this->response->redirect('http://www.qq.com',true);//跳转到马化腾首页
 让我们先创建一个简单的控制器，打开你的文本编辑器，新建一个文件并命名为 Tools.php，然后输入如下的代码:
 
 ```
-<?php
 class Tools extends Kotori_Controller {
 
     public function message($to = 'World')

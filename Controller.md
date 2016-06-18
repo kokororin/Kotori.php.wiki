@@ -149,6 +149,42 @@ $this->response->redirect('http://www.qq.com',true);//跳转到马化腾首页
     $get   =  $this->request->input('get.') //获取$_GET数组
 ```
 
+### 以 CLI 方式运行
+
+#### 让我们试一试：Hello World！
+
+让我们先创建一个简单的控制器，打开你的文本编辑器，新建一个文件并命名为 Tools.php，然后输入如下的代码:
+
+```
+<?php
+class Tools extends Kotori_Controller {
+
+    public function message($to = 'World')
+    {
+        echo "Hello {$to}!".PHP_EOL;
+    }
+}
+```
+
+现在你可以通过类似下面的 URL 来访问它:
+
+`example.com/index.php/tools/message/to`
+
+或者，我们可以通过 CLI 来访问。在 Mac/Linux 下你可以打开一个终端，在 Windows 下你可以打开 “运行”，然后输入 "cmd"，进入项目所在的目录。
+```bash
+$ cd /path/to/project;
+$ php index.php tools message
+```
+如果你操作正确，你应该会看到 `Hello World!` 。
+
+```bash
+$ php index.php tools message "John Smith"
+```
+
+这里我们传一个参数给它，这和使用 URL 参数是一样的。"John Smith" 被作为参数传入并显示出:
+
+Hello John Smith!
+
 ### 错误页面
 
 当你的系统发生错误时，将输出错误页面。

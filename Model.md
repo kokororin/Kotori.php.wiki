@@ -6,6 +6,8 @@
 
 模型是专门用来和数据库打交道的 PHP 类。例如，假设你要写一个博客，那么你应该会有一个用于插入、更新以及获取博客数据的模型类。 这里是一个模型类的例子:
 ```php
+use Kotori\Core\Model;
+
 class Blog extends Model {
 
     public $title;
@@ -29,7 +31,9 @@ class Blog extends Model {
 
 模型类的基本原型如下:
 ```php
-class {Modelname}_model extends Kotori_Model {
+use Kotori\Core\Model;
+
+class {Modelname}_model extends Model {
 
     public function __construct()
     {
@@ -38,7 +42,7 @@ class {Modelname}_model extends Kotori_Model {
 
 }
 ```
-其中，{Modelname}_model 是类的名字，确保你的类**继承**Kotori_Model 基类。
+其中，{Modelname}_model 是类的名字，确保你的类**继承**\Kotori\Core\Model 基类。
 
 ### 加载模型
 你的模型一般会在你的 控制器 的方法中加载并调用， 你可以使用下面的方法来加载模型:
@@ -52,7 +56,9 @@ $this->model->Blog->doSomeThing();
 
 
 ```php
-class Blog extends Kotori_Controller {
+use Kotori\Core\Controller;
+
+class Blog extends Controller {
 
     public function blog()
     {

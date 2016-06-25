@@ -6,9 +6,9 @@
 （以下列出的是所有配置项，无需全部填写，部分配置项带有默认值，如果您的要求不高，只需修改clone下来的index.php中已有的配置即可。）
 
 ```php
-require './Kotori.php';
+require 'vendor/autoload.php';
 
-$app = new Kotori();
+$app = new \Kotori\App();
 
 $config['APP_DEBUG'] = true; //开发模式
 $config['APP_PATH'] = './App/'; //项目目录

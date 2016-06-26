@@ -8,8 +8,6 @@
 ```php
 require 'vendor/autoload.php';
 
-$app = new \Kotori\App();
-
 $config['APP_DEBUG'] = true; //开发模式
 $config['APP_PATH'] = './App/'; //项目目录
 $config['DB_TYPE'] = 'mysql'; //数据库类型 必须指定，没有的话默认不启用数据库
@@ -21,6 +19,8 @@ $config['DB_PORT'] = 3306; //数据库端口
 $config['DB_CHARSET'] = 'utf8'; //数据库收集类型
 $config['URL_MODE'] = 'QUERY_STRING'; //默认URL模式为QUERY_STRING
 $config['ERROR_TPL'] = 'Public/error'; //自定义错误页模板
+
+$app = new \Kotori\App();
 
 $app->run();
 ```

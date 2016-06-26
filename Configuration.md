@@ -20,7 +20,7 @@ $config['DB_CHARSET'] = 'utf8'; //数据库收集类型
 $config['URL_MODE'] = 'QUERY_STRING'; //默认URL模式为QUERY_STRING
 $config['ERROR_TPL'] = 'Public/error'; //自定义错误页模板
 
-$app = new \Kotori\App();
+$app = new \Kotori\App($config);
 
 $app->run();
 ```

@@ -41,14 +41,9 @@ handle:
 
 入口文件是应用的单一入口，对应用的所有请求都定向到应用入口文件，系统会从URL参数中解析当前请求的模块、控制器和操作，默认采用的是QUERT_STRING模式，保证最高兼容性。
 
-> http://example.com/index.php?_i=控制器/操作(/参数值)  QUERY_STRING模式
-> http://example.com/控制器/操作(/参数值)   PATH_INFO模式
+> http://example.com/index.php?_i=路由名(/参数值)  QUERY_STRING模式
+> http://example.com/路由名(/参数值)   PATH_INFO模式
 
 **本文档以下默认采用PATH_INFO模式进行解释，不再阐述QUERY_STRING模式。**
-
-如果我们直接访问入口文件的话，由于URL中没有控制器和操作，因此系统会访问默认控制器（Index）的默认操作（index），因此下面的访问是等效的：
-
-> http://example.com/  
-> http://example.com/Index/index  
 
 关于参数，详见控制器部分。

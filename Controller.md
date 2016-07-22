@@ -119,6 +119,12 @@ http://example.com/News/local/123
 echo $this->route->url(array('news', 'local', '123'));
 ```
 
+多域名下的url生成:
+```
+echo $this->route->url('test', 'module1');
+```
+将返回module1对应的域名所拼接生成的url地址。
+
 ### AJAX返回
 
 用于返回JSON格式的数据。

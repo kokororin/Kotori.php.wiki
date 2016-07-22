@@ -9,7 +9,11 @@
 require 'vendor/autoload.php';
 
 $config['APP_DEBUG'] = true; //开发模式
-$config['APP_PATH'] = './App/'; //项目目录
+$config['APP_PATH'] = './app/'; //项目目录
+$config['APP_PATH'] = array(
+          '1.kotori.php' => './module1',
+          '2.kotori.php' => './module2'
+); //多域名配置
 $config['DB_TYPE'] = 'mysql'; //数据库类型 必须指定，没有的话默认不启用数据库
 $config['DB_HOST'] = '127.0.0.1'; //数据库主机
 $config['DB_USER'] = 'root'; //数据库用户名

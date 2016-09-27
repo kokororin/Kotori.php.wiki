@@ -2,18 +2,9 @@
 
 ### 什么是控制器？
 
-**简而言之，一个控制器就是一个类文件，是以一种能够和 URI 关联在一起的方式来命名的。**
+**简而言之，一个控制器就是一个类文件。**
 
-**注意，自v20160718-1444以后的版本起，URI和控制器名无关，只和路由有关。**
-
-考虑下面的 URI:
-
-```
-http://example.com/Blog/
-```
-上例中，Kotori.php 将会尝试查询一个名为 Blog.php 的控制器并加载它。
-
-**当控制器的名称和 URI 的第一段匹配上时，它将会被加载。**
+**当控制器的名称和你设置的路由匹配上时，它将会被加载。**
 
 ### 让我们试试看：Hello World！
 接下来你会看到如何创建一个简单的控制器，打开你的文本编辑器，新建一个文件 Blog.php ， 然后放入以下代码:
@@ -31,73 +22,17 @@ class Blog extends Controller {
 ```
 然后将文件保存到 app/controllers 目录下。
 
+在配置中添加 `$config['URL_ROUTE'] = array('/' => 'Hello/index');`
+
 现在使用类似下面的 URL 来访问你的站点:
 
-http://example.com/Blog/
+http://example.com/
 
 如果一切正常，你将看到：
 
-Hello World!
+`Hello World!`
 
 另外，一定要确保你的控制器继承了父控制器类，这样它才能使用父类的方法。
-
-方法
-上例中，方法名为 index() 。"index" 方法总是在 URI 的 第二段 为空时被调用。 另一种显示 "Hello World" 消息的方法是:
-
-example.com/index.php/blog/index/
-URI 中的第二段用于决定调用控制器中的哪个方法。
-
-让我们试一下，向你的控制器添加一个新的方法:
-
-```php
-use Kotori\Core\Controller;
-
-class Blog extends Controller {
-
-    public function index()
-    {
-        echo 'Hello World!';
-    }
-
-    public function comments()
-    {
-        echo 'Look at this!';
-    }
-}
-```
-现在，通过下面的 URL 来调用 comments 方法:
-```
-http://example.com/Blog/comments/
-```
-你应该能看到你的新消息了。
-
-### 通过 URI 分段向你的方法传递参数
-
-如果你的 URI 多于两个段，多余的段将作为参数传递到你的方法中。
-
-例如，假设你的 URI 是这样:
-```
-http://example.com/Products/shoes/sandals/123
-```
-你的方法将会收到第三段和第四段两个参数（"sandals" 和 "123"）:
-
-```php
-use Kotori\Core\Controller;
-
-class Products extends Controller {
-
-    public function shoes($sandals, $id)
-    {
-        echo $sandals;
-        echo $id;
-    }
-}
-```
-
-> **重要**
-> 如果你使用了 URI 路由 ，传递到你的方法的参数将是路由后的参数。
-
-
 
 ### Url生成
 

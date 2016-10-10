@@ -42,19 +42,19 @@ http://example.com/
 
 传给函数的 URI 段参数可以是一个字符串，也可以是个数组，下面是字符串的例子:
 ```
-$this->route->url('News/local/123');
+$this->route->url('news/123');
 ```
 上例将返回类似于：
 ```
-http://example.com/News/local/123
+http://example.com/news/123
 ```
 
 下面是使用数组的例子:
 ```
-echo $this->route->url(array('news', 'local', '123'));
+echo $this->route->url(array('news', '123'));
 ```
 
-多域名下的url生成:
+如果你配置了多域名，你一定希望可以分域名进行url生成:
 ```
 echo $this->route->url('test', 'module1');
 ```
@@ -79,7 +79,7 @@ $this->response->throwJson($array);
 调用示例：
 
 ```php
-$this->response->redirect('http://www.qq.com',true);//跳转到马化腾首页
+$this->response->redirect('http://www.qq.com', true);//跳转到马化腾首页
 //根据第二个参数来判断是301还是302跳转
 ```
 
@@ -116,24 +116,15 @@ class Tools extends Controller {
 }
 ```
 
-现在你可以通过类似下面的 URL 来访问它:
+我们在配置文件中添加`$config['URL_ROUTE'] = array('tools/(.*)' => array('cli' => 'Tools/message/$1'));`
 
-`example.com/index.php/tools/message/to`
-
-或者，我们可以通过 CLI 来访问。在 Mac/Linux 下你可以打开一个终端，在 Windows 下你可以打开 “运行”，然后输入 "cmd"，进入项目所在的目录。
+我们可以通过 CLI 来访问。在 Mac/Linux 下你可以打开一个终端，在 Windows 下你可以打开 “运行”，然后输入 "cmd"，进入项目所在的目录。
 ```bash
 $ cd /path/to/project;
-$ php index.php tools message
+$ php index.php tools/kotori
 ```
-如果你操作正确，你应该会看到 `Hello World!` 。
+如果你操作正确，你应该会看到 `Hello kotori!` 。
 
-```bash
-$ php index.php tools message "John Smith"
-```
-
-这里我们传一个参数给它，这和使用 URL 参数是一样的。"John Smith" 被作为参数传入并显示出:
-
-Hello John Smith!
 
 ### 错误页面
 

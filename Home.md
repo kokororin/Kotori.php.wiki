@@ -14,6 +14,7 @@
 - [配置](https://github.com/kokororin/Kotori.php/wiki/Configuration)
    * [配置加载](https://github.com/kokororin/Kotori.php/wiki/Configuration#%E9%85%8D%E7%BD%AE%E5%8A%A0%E8%BD%BD)
    * [读取配置](https://github.com/kokororin/Kotori.php/wiki/Configuration#%E8%AF%BB%E5%8F%96%E9%85%8D%E7%BD%AE)
+   * [所有配置项](https://github.com/kokororin/Kotori.php/wiki/Configuration#%E6%89%80%E6%9C%89%E9%85%8D%E7%BD%AE%E9%A1%B9)
 
 - [URL](https://github.com/kokororin/Kotori.php/wiki/URL)
    * [使用须知](https://github.com/kokororin/Kotori.php/wiki/URL#%E4%BD%BF%E7%94%A8%E9%A1%BB%E7%9F%A5)

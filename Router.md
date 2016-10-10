@@ -21,6 +21,11 @@
 这里是一些路由的例子:
 
 ```
+'/' => 'Hello/index'
+```
+首页路由绑定。
+
+```
 'journals' => 'blogs',
 ```
 URL 的第一段是单词 "journals" 时，将重定向到 "blogs" 类。

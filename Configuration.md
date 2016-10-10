@@ -2,8 +2,7 @@
 
 ### 配置加载
 
-项目配置需要在入口文件传递给Kotori.php，目前支持的配置如下：
-（以下列出的是所有配置项，无需全部填写，部分配置项带有默认值，如果您的要求不高，只需修改clone下来的index.php中已有的配置即可。）
+项目配置需要在入口文件传递给Kotori.php。
 
 ```php
 require 'vendor/autoload.php';
@@ -32,3 +31,21 @@ $app->run();
 ### 读取配置
 
 你可以在控制器、模型、模板中使用`$this->config->YOUR_CONFIG_KEY`读取配置。
+
+
+### 所有配置项
+
+| 配置名     | 说明         | 默认值          |
+|------------|--------------|-----------------|
+| APP_DEBUG  | 开发模式     | true            |
+| APP_PATH   | 项目目录     | './app'         |
+| DB_PORT    | 数据库端口   | 3306            |
+| DB_CHARSET | 数据库字符集 | 'utf8'          |
+| DB_HOST    | 数据库主机   | 无              |
+| DB_USER    | 数据库用户   | 无              |
+| DB_PWD     | 数据库密码   | 无              |
+| DB_TYPE    | 数据库类型   | 无              |
+| URL_MODE   | URL模式      | 'QUERY_STRING'  |
+| TIME_ZONE  | 时区         | 'Asia/Shanghai' |
+| ERROR_TPL  | 内部错误模板 | 无              |
+| URL_ROUTE  | 路由         | 无              |

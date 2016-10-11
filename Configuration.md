@@ -13,15 +13,6 @@ $config['APP_PATH'] = array(
           '1.kotori.php' => './module1',
           '2.kotori.php' => './module2'
 ); //多域名配置
-$config['DB_TYPE'] = 'mysql'; //数据库类型 必须指定，没有的话默认不启用数据库
-$config['DB_HOST'] = '127.0.0.1'; //数据库主机
-$config['DB_USER'] = 'root'; //数据库用户名
-$config['DB_PWD'] = 'root'; //数据库密码
-$config['DB_NAME'] = 'test'; //数据库名
-$config['DB_PORT'] = 3306; //数据库端口
-$config['DB_CHARSET'] = 'utf8'; //数据库收集类型
-$config['URL_MODE'] = 'QUERY_STRING'; //默认URL模式为QUERY_STRING
-$config['ERROR_TPL'] = 'Public/error'; //自定义错误页模板
 
 $app = new \Kotori\App($config);
 

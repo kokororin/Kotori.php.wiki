@@ -39,12 +39,7 @@ $app->run();
 |------------|--------------|-----------------|
 | APP_DEBUG  | 开发模式     | true            |
 | APP_PATH   | 项目目录     | './app'         |
-| DB_PORT    | 数据库端口   | 3306            |
-| DB_CHARSET | 数据库字符集 | 'utf8'          |
-| DB_HOST    | 数据库主机   | 无              |
-| DB_USER    | 数据库用户   | 无              |
-| DB_PWD     | 数据库密码   | 无              |
-| DB_TYPE    | 数据库类型   | 无              |
+| DB         | 数据库配置   | 无            |
 | URL_MODE   | URL模式      | 'QUERY_STRING'  |
 | TIME_ZONE  | 时区         | 'Asia/Shanghai' |
 | ERROR_TPL  | 内部错误模板 | 无              |

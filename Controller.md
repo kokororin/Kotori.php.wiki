@@ -69,7 +69,7 @@ echo $this->route->url('test', 'module1');
 ```php
 $array['name'] = 'MahuaTeng';
 $array['length'] = 1;
-$this->response->throwJson($array);
+$this->response->throwJSON($array);
 ```
 
 ### 跳转

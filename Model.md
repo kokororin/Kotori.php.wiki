@@ -6,6 +6,8 @@
 
 模型是专门用来和数据库打交道的 PHP 类。例如，假设你要写一个博客，那么你应该会有一个用于插入、更新以及获取博客数据的模型类。 这里是一个模型类的例子:
 ```php
+namespace app\models;
+
 use Kotori\Core\Model;
 
 class Blog extends Model {
@@ -58,6 +60,8 @@ $this->model->Blog->doSomeThing();
 
 
 ```php
+namespace app\controllers;
+
 use Kotori\Core\Controller;
 
 class Blog extends Controller {

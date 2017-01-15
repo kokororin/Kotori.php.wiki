@@ -23,7 +23,7 @@ PHP 5.3-7，推荐使用PHP 5.5-7.1。
 > htdocs  WEB部署目录（或者子目录）  
 > ├─index.php         入口文件  
 > ├─app               应用目录  
-> ├─public            静态文件目录
+> ├─public            静态文件目录  
 > └─vendor            composer相关
 
 ### 开发建议

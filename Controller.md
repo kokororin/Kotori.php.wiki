@@ -100,6 +100,10 @@ $this->response->redirect('http://www.qq.com', true);//跳转到马化腾首页
     $get   =  $this->request->input('get.') //获取$_GET数组
 ```
 
+### 缓存
+
+哼，自己看源码吧Orz
+
 ### 以 CLI 方式运行
 
 #### 让我们试一试：Hello World！

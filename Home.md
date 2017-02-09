@@ -29,7 +29,7 @@
    * [AJAX返回](https://github.com/kokororin/Kotori.php/wiki/Controller#ajax%E8%BF%94%E5%9B%9E)
    * [跳转](https://github.com/kokororin/Kotori.php/wiki/Controller#%E8%B7%B3%E8%BD%AC)
    * [接受安全的变量](https://github.com/kokororin/Kotori.php/wiki/Controller#%E6%8E%A5%E5%8F%97%E5%AE%89%E5%85%A8%E7%9A%84%E5%8F%98%E9%87%8F)
-   * [控制器间相互调用](https://github.com/kokororin/Kotori.php/wiki/Controller#%E6%8E%A7%E5%88%B6%E5%99%A8%E9%97%B4%E7%9B%B8%E4%BA%92%E8%B0%83%E7%94%A8)
+   * [缓存](https://github.com/kokororin/Kotori.php/wiki/Controller#%E7%BC%93%E5%AD%98)
    * [以 CLI 方式运行](https://github.com/kokororin/Kotori.php/wiki/Controller#%E4%BB%A5-cli-%E6%96%B9%E5%BC%8F%E8%BF%90%E8%A1%8C)
    * [错误页面](https://github.com/kokororin/Kotori.php/wiki/Controller#%E9%94%99%E8%AF%AF%E9%A1%B5%E9%9D%A2)
 

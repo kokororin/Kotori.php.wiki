@@ -19,9 +19,22 @@ RewriteRule ^(.*)$ index.php [L,E=PATH_INFO:$1]
 Nginx配置：
 ```
 location / {
-        try_files $uri @rewrite;
-    }
-location @rewrite {
+        try_files $uri @kotori;
+}
+
+location ~ /vendor {
+    return 403;
+}
+
+location ~ /composer.(json|lock) {
+    return 403;
+}
+
+location ~ /app {
+    return 403;
+}
+
+location @kotori {
         set $static 0;
         if  ($uri ~ \.(css|js|jpg|jpeg|png|gif|ico|woff|eot|svg|css\.map|min\.map)$) {
             set $static 1;
@@ -29,7 +42,7 @@ location @rewrite {
         if ($static = 0) {
             rewrite ^/(.*)$ /index.php?_i=$1;
         }
-    }
+}
 ```
 SAE配置：
 ```

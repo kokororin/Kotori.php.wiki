@@ -7,32 +7,24 @@
 ### 服务器配置
 
 Apache配置：
+```
+// TODO
+```
 
-```
-<IfModule mod_rewrite.c>
-RewriteEngine on
-RewriteCond %{REQUEST_FILENAME} !-d
-RewriteCond %{REQUEST_FILENAME} !-f
-RewriteRule ^(.*)$ index.php [L,E=PATH_INFO:$1]
-</IfModule>
-```
 Nginx配置：
 ```
+server {
+listen 80;
+listen 443 ssl http2;
+server_name example.com;
+access_log off;
+index index.html index.htm index.php;
+root /path/to/your/kotori.php/public;
+
+
 location / {
-        try_files $uri @kotori;
-}
-
-location ~ /vendor {
-    return 403;
-}
-
-location ~ /composer.(json|lock) {
-    return 403;
-}
-
-location ~ /app {
-    return 403;
-}
+    try_files $uri @kotori;
+    }
 
 location @kotori {
         set $static 0;
@@ -42,12 +34,9 @@ location @kotori {
         if ($static = 0) {
             rewrite ^/(.*)$ /index.php?_i=$1;
         }
+    }
+
 }
-```
-SAE配置：
-```
-handle:
-- rewrite: if(!is_dir() && !is_file() && path~"^(.*)$") goto "/index.php/$1"
 ```
 
 ### URL格式

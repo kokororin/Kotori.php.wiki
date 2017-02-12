@@ -3,12 +3,28 @@
 ### 服务器配置
 
 Apache配置：
-```
-// TODO
+```apache
+<VirtualHost *:80>
+# Host that will serve this project.
+    ServerName example.com
+ 
+# The location of our projects public directory.
+    DocumentRoot /path/to/your/kotori.php/public
+
+# Rewrites for pretty URLs, better not to rely on .htaccess.
+    <Directory /path/to/your/kotori.php/public/>
+        <IfModule mod_rewrite.c>
+            RewriteEngine on
+			RewriteCond %{REQUEST_FILENAME} !-d
+			RewriteCond %{REQUEST_FILENAME} !-f
+			RewriteRule ^(.*)$ index.php [L,E=PATH_INFO:$1]
+        </IfModule>
+    </Directory>
+</VirtualHost>
 ```
 
 Nginx配置：
-```
+```nginx
 server {
 listen 80;
 listen 443 ssl http2;

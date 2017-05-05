@@ -1,8 +1,8 @@
 ## URL
 
-### 服务器配置
+### Server Configuration
 
-Apache配置：
+Apache:
 ```apache
 <VirtualHost *:80>
 # Host that will serve this project.
@@ -23,7 +23,7 @@ Apache配置：
 </VirtualHost>
 ```
 
-Nginx配置：
+Nginx:
 ```nginx
 server {
 listen 80;
@@ -51,13 +51,11 @@ location @kotori {
 }
 ```
 
-### URL格式
+### URL format
 
-入口文件是应用的单一入口，对应用的所有请求都定向到应用入口文件，系统会从URL参数中解析当前请求的模块、控制器和操作，默认采用的是QUERT_STRING模式，保证最高兼容性。
+The entry file is the single entry for the application. All requests for the application are directed to the application entry file. The system will resolve the module, controller and action of the current request from the URL parameter. The default URL MODE is `QUERT_STRING` mode, which guarantees the highest compatibility.
 
-> http://example.com/index.php?_i=路由名(/参数值)  QUERY_STRING模式
-> http://example.com/路由名(/参数值)   PATH_INFO模式
+> http://example.com/index.php?_i=route(/params)  QUERY_STRING　MODE
+> http://example.com/route(/params)   PATH_INFO MODE
 
-**本文档以下默认采用PATH_INFO模式进行解释，不再阐述QUERY_STRING模式。**
-
-关于参数，详见控制器部分。
+**This document used `PATH_INFO` mode to explain, no longer elaborate QUERY_STRING mode**

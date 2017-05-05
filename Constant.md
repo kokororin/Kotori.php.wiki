@@ -1,9 +1,6 @@
-## 系统常量
+## Constant
 
-> CONTROLLER_NAME 当前控制器名  
-> ACTION_NAME 当前操作名  
-> PUBLIC_DIR public路径  
-> URI 当前uri  
-> $this->request->isPost() 是否POST方式  
-> $this->request->isGet() 是否GET方式  
-> $this->request->isAjax() 是否AJAX方式  
+> CONTROLLER_NAME Current controller name   
+> ACTION_NAME Current action name    
+> PUBLIC_DIR public dir url   
+> URI Current URI   

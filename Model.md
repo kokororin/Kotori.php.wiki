@@ -46,7 +46,7 @@ class {Modelname} extends Model {
 
 }
 ```
-Where {Modelname} is the name of the class, making sure your class ** inherits the `\Kotori\Core\Model` base class.
+Where {Modelname} is the name of the class, making sure your class **inherits** the `\Kotori\Core\Model` base class.
 
 ### Loading Models
 Your model will typically be loaded and called in your controller's method, and you can use the following methods to load the model:

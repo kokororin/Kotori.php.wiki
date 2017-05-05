@@ -5,7 +5,7 @@
 The project configuration needs to be passed in the entry file.
 
 ```php
-require 'vendor/autoload.php';
+require __DIR__ . '/../vendor/autoload.php';
 
 $config['APP_DEBUG'] = true; // debug mode
 $config['APP_NAME'] = 'app'; // application name

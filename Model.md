@@ -1,10 +1,10 @@
-## 模型
-模型对于那些想使用更传统的 MVC 模式的人来说是可选的。
+## Model
+The model is optional for those who want to use a more traditional MVC model.
 
 
-### 什么是模型？
+### What is a model?
 
-模型是专门用来和数据库打交道的 PHP 类。例如，假设你要写一个博客，那么你应该会有一个用于插入、更新以及获取博客数据的模型类。 这里是一个模型类的例子:
+The model is specifically a PHP class used to work with the database. For example, if you want to write a blog, then you should have a model class for inserting, updating, and getting blog data. Here is an example of a model class:
 ```php
 namespace app\models;
 
@@ -28,10 +28,10 @@ class Blog extends Model {
     }
 }
 ```
-### 剖析模型
-模型类位于你的 app/models 目录下。具体文件名为{Modelname}
+### Analysis model
+The model class is located in your `app/models` directory. The specific file is named {Modelname}
 
-模型类的基本原型如下:
+The basic prototype of the model class is:
 ```php
 namespace app\models;
 
@@ -46,17 +46,17 @@ class {Modelname} extends Model {
 
 }
 ```
-其中，{Modelname} 是类的名字，确保你的类**继承**\Kotori\Core\Model 基类。
+Where {Modelname} is the name of the class, making sure your class ** inherits the `\Kotori\Core\Model` base class.
 
-### 加载模型
-你的模型一般会在你的 控制器 的方法中加载并调用， 你可以使用下面的方法来加载模型:
+### Loading Models
+Your model will typically be loaded and called in your controller's method, and you can use the following methods to load the model:
 
 ```
 $this->model->Blog->doSomeThing();
 ```
 
 
-这里是一个例子，该控制器加载一个模型，并处理一个视图:
+Here is an example where the controller loads a model and processes a view:
 
 
 ```php
@@ -75,7 +75,7 @@ class Blog extends Controller {
 }
 ```
 
-该模型如下:
+The model is as follows:
 ```php
 namespace app\models;
 

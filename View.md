@@ -23,7 +23,7 @@ class Index extends Controller {
     }
 }
 ```
-### inherit
+### Inherit
 
 Template inheritance function. The method can be passed two arguments, the first argument is the template variable name, just similar to the display method, and the second argument is data, usually not necessary.
 

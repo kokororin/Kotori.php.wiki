@@ -89,7 +89,7 @@ $this->response->redirect('http://www.qq.com', true);// redirect to QQ
 
 In the process of Web development, we often need to obtain the system variables or user submitted data, these data are complex, and accidentally easy to cause security risks, but you can easily get and control the variables with our framework.
 
-示例：
+Example:
 
 ```php
     $id    =  $this->request->input('get.id'); // $_GET['id']

@@ -1,37 +1,37 @@
-## 配置
+## Configuration
 
-### 配置加载
+### Loading Configuration
 
-项目配置需要在入口文件传递给Kotori.php。
+The project configuration needs to be passed in the entry file.
 
 ```php
 require 'vendor/autoload.php';
 
-$config['APP_DEBUG'] = true; //开发模式
-$config['APP_NAME'] = 'app'; //项目名称/目录名
+$config['APP_DEBUG'] = true; // debug mode
+$config['APP_NAME'] = 'app'; // application name
 $config['APP_NAME'] = array(
           '1.kotori.php' => 'module1',
           '2.kotori.php' => 'module2'
-); //多域名配置
+); // or multi-domain mode
 
 $app = new \Kotori\App($config);
 
 $app->run();
 ```
 
-### 读取配置
+### Reading Configuration
 
-你可以在控制器、模型、模板中使用`$this->config->YOUR_CONFIG_KEY`读取配置。
+You can use `$this->config->YOUR_CONFIG_KEY` to read the configuration in the controller, model, and view.
 
 
-### 所有配置项
+### All configuration items
 
-| 配置名     | 说明               | 默认值          |
+| key     | description               | default value        |
 |------------|--------------      |-----------------|
-| APP_DEBUG  | 开发模式           | true            |
-| APP_NAME   | 项目名称/目录名     | 'app'         |
-| DB         | 数据库配置          | 无            |
-| URL_MODE   | URL模式             | 'QUERY_STRING'  |
-| TIME_ZONE  | 时区                 | 'Asia/Shanghai' |
-| ERROR_TPL  | 内部错误模板         | 无              |
-| URL_ROUTE  | 路由                 | 无              |
+| APP_DEBUG  | Debug mode           | true            |
+| APP_NAME   | Application name     | 'app'         |
+| DB         | Databases         | NULL           |
+| URL_MODE   | URL Mode          | 'QUERY_STRING'  |
+| TIME_ZONE  | Time Zone          | 'Asia/Shanghai' |
+| ERROR_TPL  | Error Template         | NULL             |
+| URL_ROUTE  | Routes                 | NULL              |

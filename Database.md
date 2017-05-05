@@ -1,29 +1,29 @@
-## 数据库操作
+## Database
 
-数据库类直接采用Medoo。
+The database class uses Medoo.
 
-[详细文档请点击](http://medoo.in/doc)
+[For more information, please click here](http://medoo.in/doc)
 
-在入口文件中配置好有关数据库的几个常量后，即可以单例模式调用数据库层，支持单数据库或多数据库。
+After you have configured several constants for the database in the entry file, you can invoke the database layer in a singleton mode, support single database, or multiple databases.
 
-单数据库配置
+single database
 ```
     'DB' => array(
-        '名称随意' => array(
+        'THE NAME YOU WANTED' => array(
             'HOST' => '127.0.0.1',
             'USER' => 'root',
             'PWD' => '123456',
             'NAME' => 'test',
             'TYPE' => 'mysql',
-            'PORT' => 3306,//可以不填
-            'CHARSET' => 'utf8'//可以不填
+            'PORT' => 3306,// not necessary
+            'CHARSET' => 'utf8'// not necessary
         ),
     )
 ```
 
-使用`$this->db`获得数据库实例
+Use `$this->db` to get the database instance
 
-多数据库配置
+multiple databases
 ```
     'DB' => array(
         'test' => array(
@@ -49,4 +49,4 @@
         ),
     )
 ```
-使用`$this->db($key)`获得数据库实例，如`$this->db('test')`，`$this->db('dist')`。
+Use `$this->db($key)` to get a database instance, such as `$this->db('test')`, `$this->db ('dist')`.

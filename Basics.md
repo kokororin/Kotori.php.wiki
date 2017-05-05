@@ -1,44 +1,13 @@
-## 基础
+## Basics
 
-### 简介
-本框架是一个典型的MVC框架，部分代码来源于ThinkPHP和CodeIgniter。本文档使您快速熟悉本框架。
-Kotori.php无需任何安装，直接拷贝到你的电脑或者服务器的WEB运行目录下面即可。
+### Introduction
+This framework is a typical MVC framework, some of codes come from ThinkPHP and CodeIgniter. This document makes you familiar with this framework quickly.
 
-### 环境要求
+### Environmental requirements
+The core framework's running memory consumption is very low, and its own file size is lightweight, so there will not be space and memory footprint.
 
-框架本身没有什么特别模块要求，具体的应用系统运行环境要求视开发所涉及的模块。Kotori.php底层运行的内存消耗极低，而本身的文件大小也是轻量级的，因此不会出现空间和内存占用的瓶颈。
+#### PHP version requirements
+PHP> = 5.4, it is recommended to use PHP 7.0.
 
-#### PHP版本要求
-
-PHP >= 5.4，推荐使用PHP 7.0。
-
-#### 支持的服务器和数据库环境
-
-* 支持Windows/Unix服务器环境
-* 可运行于包括Apache、IIS和nginx在内的多种WEB服务器和模式
-* 支持Mysql数据库和连接
-
-### 目录结构
-
-> htdocs  WEB部署目录（或者子目录）  
-> ├─index.php         入口文件  
-> ├─app               应用目录  
-> ├─public            静态文件目录  
-> └─vendor            composer相关
-
-### 开发建议
-
-* 遵循框架的命名规范和目录规范；
-* 多看看日志文件，查找隐患问题；
-* 养成使用input函数获取输入变量的好习惯；
-
-### 入口文件
-
-Kotori.php采用单一入口模式进行项目部署和访问，无论完成什么功能，都通过入口文件进行请求。
-
-#### 入口文件定义
-
-入口文件主要完成：
-* 定义项目路径（必须）
-* 定义系统相关常量（可选）
-* 载入框架核心文件（必须）
+### Entry
+Kotori.php uses a single entry model for project deployment and access, regardless of which function is done, through the entry file to request.

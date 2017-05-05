@@ -58,4 +58,4 @@ The entry file is the single entry for the application. All requests for the app
 > http://example.com/index.php?_i=route(/params)  QUERY_STRING MODE
 > http://example.com/route(/params)   PATH_INFO MODE
 
-**This document used `PATH_INFO` mode to explain, no longer elaborate QUERY_STRING mode**
+**This document used `PATH_INFO` mode to explain, no longer elaborate `QUERY_STRING` mode**

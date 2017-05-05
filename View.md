@@ -6,9 +6,9 @@ The view engine uses the native PHP, not using the template language.
 
 Use `View::assign()` to assign variable to view, `View::display()` to render view.
 
-The assign method can be passed two arguments, the first argument is the template variable name, and the second argument is the template variable value.
+The `assign` method can be passed two arguments, the first argument is the template variable name, and the second argument is the template variable value.
 
-The display method can accept 1 or 0 arguments.
+The `display` method can accept 1 or 0 arguments.
 
 Example:
 
@@ -25,7 +25,7 @@ class Index extends Controller {
 ```
 ### Inherit
 
-Template inheritance function. The method can be passed two arguments, the first argument is the template variable name, just similar to the display method, and the second argument is data, usually not necessary.
+Template inheritance function. The `need` method can be passed two arguments, the first argument is the template variable name, just similar to the `display` method, and the second argument is data, usually not necessary.
 
 For example, there is a public header file located in `View/Public/header.html`:
 ```php

@@ -55,7 +55,7 @@ location @kotori {
 
 The entry file is the single entry for the application. All requests for the application are directed to the application entry file. The system will resolve the module, controller and action of the current request from the URL parameter. The default URL MODE is `QUERT_STRING` mode, which guarantees the highest compatibility.
 
-> http://example.com/index.php?_i=route(/params)  QUERY_STRING　MODE
+> http://example.com/index.php?_i=route(/params)  QUERY_STRING MODE
 > http://example.com/route(/params)   PATH_INFO MODE
 
 **This document used `PATH_INFO` mode to explain, no longer elaborate QUERY_STRING mode**

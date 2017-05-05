@@ -1,13 +1,13 @@
-## 控制器
+## Controller
 
-### 什么是控制器？
+### What is a controller?
 
-**简而言之，一个控制器就是一个类文件。**
+**In short, a controller is a class file.**
 
-**当控制器的名称和你设置的路由匹配上时，它将会被加载。**
+**When the name of the controller matches the route you set, it will be loaded.**
 
-### 让我们试试看：Hello World！
-接下来你会看到如何创建一个简单的控制器，打开你的文本编辑器，新建一个文件 Blog.php ， 然后放入以下代码:
+### Let's try: Hello World!
+Then you will see how to create a simple controller, open your text editor, create a new file `Blog.php`, and then add the following code:
 
 ```php
 namespace app\controllers;
@@ -22,51 +22,51 @@ class Blog extends Controller {
     }
 }
 ```
-然后将文件保存到 app/controllers 目录下。
+Then save the file to the `app/controllers` directory.
 
-在配置中添加 `$config['URL_ROUTE'] = array('/' => 'Hello/index');`
+Added in configuration `$config['URL_ROUTE'] = array('/' => 'Hello/index');`
 
-现在使用类似下面的 URL 来访问你的站点:
+Now use the URL similar to the following to access your site:
 
-http://example.com/
+`http://example.com/`
 
-如果一切正常，你将看到：
+If everything is fine, you will see:
 
 `Hello World!`
 
-另外，一定要确保你的控制器继承了父控制器类，这样它才能使用父类的方法。
+Also, make sure that your controller inherits the parent controller class so that it can use the parent class method.
 
-### Url生成
+### Generating URL
 
-为了配合URL格式，我们需要能够动态的根据当前的URL设置生成对应的URL地址，为此，内置提供了url方法，用于URL的动态生成，可以确保项目在移植过程中不受环境的影响。
+In order to match the URL format, we need to be able to dynamically generate the corresponding URL address based on the current URL settings. To this end, the built-in url method is provided for dynamic generation of URLs to ensure that the project is not affected by the environment during the migration process.
 
-推荐在任何时候都使用这种方法来生成你的 URL ，这样在你的 URL 变动时你的代码将具有可移植性。
+It is recommended that you use this method at any time to generate your URL so that your code will be portable when your environment changes.
 
-传给函数的 URI 段参数可以是一个字符串，也可以是个数组，下面是字符串的例子:
+The URI segment parameters which passed to the function can be a string, it can also be an array, the following is an example of a string:
 ```
 $this->route->url('news/123');
 ```
-上例将返回类似于：
+The example above returns something like:
 ```
 http://example.com/news/123
 ```
 
-下面是使用数组的例子:
+Here's an example of using an array:
 ```
 echo $this->route->url(array('news', '123'));
 ```
 
-如果你配置了多域名，你一定希望可以分域名进行url生成:
+If you configure a multi-domain name, you must hope that we can generate url base on multi-domain:
 ```
 echo $this->route->url('test', 'module1');
 ```
-将返回module1对应的域名所拼接生成的url地址。
+Will return to the `module1` corresponding to the domain name stitching generated url address.
 
-### AJAX返回
+### JSON outputs
 
-用于返回JSON格式的数据。
+Used to return JSON formated data.
 
-调用示例：
+Example:
 
 ```php
 $array['name'] = 'MahuaTeng';
@@ -74,41 +74,41 @@ $array['length'] = 1;
 $this->response->throwJSON($array);
 ```
 
-### 跳转
+### Redirection
 
-301/302跳转到某页面
+301/302 Redirect to a page
 
-调用示例：
+Example:
 
 ```php
-$this->response->redirect('http://www.qq.com', true);//跳转到马化腾首页
-//根据第二个参数来判断是301还是302跳转
+$this->response->redirect('http://www.qq.com', true);// redirect to QQ
+// the second parameter determines whether 301 or 302
 ```
 
-### 接受安全的变量
+### Accept safe variables
 
-在Web开发过程中，我们经常需要获取系统变量或者用户提交的数据，这些变量数据错综复杂，而且一不小心就容易引起安全隐患，但是如果利用好框架P提供的变量获取功能，就可以轻松的获取和驾驭变量了。
+In the process of Web development, we often need to obtain the system variables or user submitted data, these data are complex, and accidentally easy to cause security risks, but you can easily get and control the variables with our framework.
 
 示例：
 
 ```php
-    $id    =  $this->request->input('get.id'); // 获取get变量
-    $name  =  $this->request->input('post.name');  // 获取post变量
-    $value =  $this->request->input('session.var'); // 获取session变量
-    $name  =  $this->request->input('cookie.name'); //获取cookie变量
-    $file  =  $this->request->input('server.PHP_SELF'); // 获取server变量
-    $get   =  $this->request->input('get.') //获取$_GET数组
+    $id    =  $this->request->input('get.id'); // $_GET['id']
+    $name  =  $this->request->input('post.name');  // $_GET['name']
+    $value =  $this->request->input('session.var'); // $_SESSION['var']
+    $name  =  $this->request->input('cookie.name'); //$_COOKIE['name']
+    $file  =  $this->request->input('server.PHP_SELF'); // $_SERVER['PHP_SELF']
+    $get   =  $this->request->input('get.') // $_GET
 ```
 
-### 缓存
+### Cache
 
-哼，自己看源码吧Orz
+Sorry, document is not ready.
 
-### 以 CLI 方式运行
+### Running in CLI mode
 
-#### 让我们试一试：Hello World！
+#### Let's try: Hello World!
 
-让我们先创建一个简单的控制器，打开你的文本编辑器，新建一个文件并命名为 Tools.php，然后输入如下的代码:
+Let's first create a simple controller, open your text editor, create a new file and name it `Tools.php`, and then enter the following code:
 
 ```
 namespace app\controllers;
@@ -124,19 +124,19 @@ class Tools extends Controller {
 }
 ```
 
-我们在配置文件中添加`$config['URL_ROUTE'] = array('tools/(.*)' => array('cli' => 'Tools/message/$1'));`
+Added in the configuration file `$config['URL_ROUTE'] = array('tools/(.*)' => array('cli' => 'Tools/message/$1'));`
 
-我们可以通过 CLI 来访问。在 Mac/Linux 下你可以打开一个终端，在 Windows 下你可以打开 “运行”，然后输入 "cmd"，进入项目所在的目录。
+We can access through the CLI. In Mac/Linux you can open a terminal, in Windows you can open the "run", and then enter "cmd", then go to the project directory.
 ```bash
 $ cd /path/to/project;
 $ php index.php tools/kotori
 ```
-如果你操作正确，你应该会看到 `Hello kotori!` 。
+If you are working correctly, you should see `Hello kotori! '.
 
 
-### 错误页面
+### Error page
 
-当你的系统发生错误时，将输出错误页面。
-如果你打开了APP_DEBUG模式，将在视图右下角现实Trace信息，方便进行错误、SQL调试。
-如果你需要自定义错误模板，请参照views/Public/error.html自行修改。
-需要注意的是关闭APP_DEBUG后将不再显示错误信息。
+When an error occurs in your system, an error page is output.
+If you open the `APP_DEBUG` mode, it will be shown in the lower right corner of the view, making it easy to debug.
+If you need to customize the error template, please refer to `views/Public/error.html` and modify.
+It is important to note that the error message will no longer be displayed after closing APP_DEBUG.

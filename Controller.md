@@ -92,12 +92,15 @@ In the process of Web development, we often need to obtain the system variables 
 Example:
 
 ```php
-    $id    =  $this->request->input('get.id'); // $_GET['id']
-    $name  =  $this->request->input('post.name');  // $_GET['name']
-    $value =  $this->request->input('session.var'); // $_SESSION['var']
-    $name  =  $this->request->input('cookie.name'); //$_COOKIE['name']
-    $file  =  $this->request->input('server.PHP_SELF'); // $_SERVER['PHP_SELF']
-    $get   =  $this->request->input('get.') // $_GET
+    $id    =  $this->request->get('id'); // $_GET['id']
+    $name  =  $this->request->post('name');  // $_POST['name']
+    $value =  $this->request->session('var'); // $_SESSION['var']
+    $file  =  $this->request->server('PHP_SELF'); // $_SERVER['PHP_SELF']
+    $get   =  $this->request->get(); // $_GET
+              $this->request->cookie('name', 'value'); // $_COOKIE['name'] = 'value';
+    $name  =  $this->request->cookie('name'); // $_COOKIE['name']
+              $this->request->cookie('name', null); // delete $_COOKIE['name']
+              $this->request->cookie(null); // delete $_COOKIE
 ```
 
 ### Cache

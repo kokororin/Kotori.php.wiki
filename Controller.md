@@ -94,13 +94,15 @@ Example:
 ```php
     $id    =  $this->request->get('id'); // $_GET['id']
     $name  =  $this->request->post('name');  // $_POST['name']
-    $value =  $this->request->session('var'); // $_SESSION['var']
     $file  =  $this->request->server('PHP_SELF'); // $_SERVER['PHP_SELF']
     $get   =  $this->request->get(); // $_GET
               $this->request->cookie('name', 'value'); // $_COOKIE['name'] = 'value';
     $name  =  $this->request->cookie('name'); // $_COOKIE['name']
               $this->request->cookie('name', null); // delete $_COOKIE['name']
               $this->request->cookie(null); // delete $_COOKIE
+    $name  =  $this->request->session('name'); // $_SESSION['name']
+              $this->request->session('name', null); // delete $_SESSION['name']
+              $this->request->session(null); // delete $_SESSION
 ```
 
 ### Cache

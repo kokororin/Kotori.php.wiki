@@ -21,7 +21,7 @@ $app->run();
 
 ### Reading Configuration
 
-You can use `$this->config->YOUR_CONFIG_KEY` to read the configuration in the controller, model, and view.
+You can use `$this->config->get(YOUR_CONFIG_KEY)` to read the configuration in the controller, model, and view.
 
 
 ### All configuration items

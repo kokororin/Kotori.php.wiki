@@ -7,9 +7,9 @@ The project configuration needs to be passed in the entry file.
 ```php
 require __DIR__ . '/../vendor/autoload.php';
 
-$config['APP_DEBUG'] = true; // debug mode
-$config['APP_NAME'] = 'app'; // application name
-$config['APP_NAME'] = array(
+$config['app_debug'] = true; // debug mode
+$config['app_name'] = 'app'; // application name
+$config['app_name'] = array(
           '1.kotori.php' => 'module1',
           '2.kotori.php' => 'module2'
 ); // or multi-domain mode
@@ -28,10 +28,10 @@ You can use `$this->config->get(YOUR_CONFIG_KEY)` to read the configuration in t
 
 | key     | description               | default value        |
 |------------|--------------      |-----------------|
-| APP_DEBUG  | Debug mode           | true            |
-| APP_NAME   | Application name     | 'app'         |
-| DB         | Databases         | NULL           |
-| URL_MODE   | URL Mode          | 'QUERY_STRING'  |
-| TIME_ZONE  | Time Zone          | 'Asia/Shanghai' |
-| ERROR_TPL  | Error Template         | NULL             |
-| URL_ROUTE  | Routes                 | NULL              |
+| app_debug  | Debug mode           | true            |
+| app_name   | Application name     | 'app'         |
+| db         | Databases         | NULL           |
+| url_mode   | URL Mode          | 'QUERY_STRING'  |
+| time_zone  | Time Zone          | 'Asia/Shanghai' |
+| error_tpl  | Error Template         | NULL             |
+| url_route  | Routes                 | NULL              |

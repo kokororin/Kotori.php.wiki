@@ -24,7 +24,7 @@ class Blog extends Controller {
 ```
 Then save the file to the `app/controllers` directory.
 
-Added in configuration `$config['URL_ROUTE'] = array('/' => 'Hello/index');`
+Added in configuration `$config['url_route'] = array('/' => 'Hello/index');`
 
 Now use the URL similar to the following to access your site:
 
@@ -129,7 +129,7 @@ class Tools extends Controller {
 }
 ```
 
-Added in the configuration file `$config['URL_ROUTE'] = array('tools/(.*)' => array('cli' => 'Tools/message/$1'));`
+Added in the configuration file `$config['url_route'] = array('tools/(.*)' => array('cli' => 'Tools/message/$1'));`
 
 We can access through the CLI. In Mac/Linux you can open a terminal, in Windows you can open the "run", and then enter "cmd", then go to the project directory.
 ```bash
@@ -142,6 +142,6 @@ If you are working correctly, you should see `Hello kotori! '.
 ### Error page
 
 When an error occurs in your system, an error page is output.
-If you open the `APP_DEBUG` mode, it will be shown in the lower right corner of the view, making it easy to debug.
+If you open the `app_debug` mode, it will be shown in the lower right corner of the view, making it easy to debug.
 If you need to customize the error template, please refer to `views/Public/error.html` and modify.
-It is important to note that the error message will no longer be displayed after closing APP_DEBUG.
+It is important to note that the error message will no longer be displayed after closing app_debug.

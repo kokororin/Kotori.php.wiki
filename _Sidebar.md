@@ -5,6 +5,5 @@
 - [Model](https://github.com/kokororin/Kotori.php/wiki/Model)
 - [View](https://github.com/kokororin/Kotori.php/wiki/View)
 - [Database](https://github.com/kokororin/Kotori.php/wiki/Database)
-- [Constant](https://github.com/kokororin/Kotori.php/wiki/Constant)
 - [Routing](https://github.com/kokororin/Kotori.php/wiki/Routing)
 - [Advanced](https://github.com/kokororin/Kotori.php/wiki/Advanced)

@@ -7,9 +7,9 @@ The route is used to bind the URI to the controller, action.
 
 ### Setting your own routing rules
 
-Set the URL_ROUTE array in the entry file:
+Set the url_route array in the entry file:
 ```
-'URL_ROUTE' => array(
+'url_route' => array(
   'product/([0-9])'=>'catalog/product_lookup',
 );
 ```

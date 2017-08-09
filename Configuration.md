@@ -31,7 +31,7 @@ You can use `$this->config->get(YOUR_CONFIG_KEY)` to read the configuration in t
 | app_debug  | Debug mode           | true            |
 | app_name   | Application name     | 'app'         |
 | db         | Databases         | NULL           |
-| url_mode   | URL Mode          | 'QUERY_STRING'  |
+| url_mode   | URL Mode          | 'query_string'  |
 | time_zone  | Time Zone          | 'Asia/Shanghai' |
 | error_tpl  | Error Template         | NULL             |
 | url_route  | Routes                 | NULL              |

@@ -36,8 +36,6 @@
 
 - [Database](https://github.com/kokororin/Kotori.php/wiki/Database)
 
-- [Constants](https://github.com/kokororin/Kotori.php/wiki/Constant)
-
 - [Routing](https://github.com/kokororin/Kotori.php/wiki/Routing)
    * [What is route](https://github.com/kokororin/Kotori.php/wiki/Routing#what-is-route)
    * [Setting your own routing rules](https://github.com/kokororin/Kotori.php/wiki/Routing#setting-your-own-routing-rules)

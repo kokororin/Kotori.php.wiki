@@ -35,3 +35,5 @@ You can use `$this->config->get(YOUR_CONFIG_KEY)` to read the configuration in t
 | time_zone  | Time Zone          | 'Asia/Shanghai' |
 | error_tpl  | Error Template         | NULL             |
 | url_route  | Routes                 | NULL              |
+| cache      | Cache driver             | ['adapter' => 'dummy'] |
+| session    | Session driver          |  ['adapter' => ''] |

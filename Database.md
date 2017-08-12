@@ -8,15 +8,15 @@ After you have configured several constants for the database in the entry file, 
 
 single database
 ```
-    'DB' => array(
+    'db' => array(
         'THE NAME YOU WANTED' => array(
-            'HOST' => '127.0.0.1',
-            'USER' => 'root',
-            'PWD' => '123456',
-            'NAME' => 'test',
-            'TYPE' => 'mysql',
-            'PORT' => 3306,// not necessary
-            'CHARSET' => 'utf8'// not necessary
+            'host' => '127.0.0.1',
+            'user' => 'root',
+            'pwd' => '123456',
+            'name' => 'test',
+            'type' => 'mysql',
+            'port' => 3306,// not necessary
+            'charset' => 'utf8'// not necessary
         ),
     )
 ```
@@ -25,27 +25,27 @@ Use `$this->db` to get the database instance
 
 multiple databases
 ```
-    'DB' => array(
+    'db' => array(
         'test' => array(
-            'HOST' => '127.0.0.1',
-            'USER' => 'root',
-            'PWD' => '123456',
-            'NAME' => 'test',
-            'TYPE' => 'mysql',
+            'host' => '127.0.0.1',
+            'user' => 'root',
+            'pwd' => '123456',
+            'name' => 'test',
+            'type' => 'mysql',
         ),
         'dist' => array(
-            'HOST' => '127.0.0.1',
-            'USER' => 'root',
-            'PWD' => '123456',
-            'NAME' => 'dist',
-            'TYPE' => 'mysql',
+            'host' => '127.0.0.1',
+            'user' => 'root',
+            'pwd' => '123456',
+            'name' => 'dist',
+            'type' => 'mysql',
         ),
         'dev' => array(
-            'HOST' => '127.0.0.1',
-            'USER' => 'root',
-            'PWD' => '123456',
-            'NAME' => 'dev',
-            'TYPE' => 'mysql',
+            'host' => '127.0.0.1',
+            'user' => 'root',
+            'pwd' => '123456',
+            'name' => 'dev',
+            'type' => 'mysql',
         ),
     )
 ```

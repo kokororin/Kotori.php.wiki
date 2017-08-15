@@ -43,6 +43,9 @@
    * [Callbacks](https://github.com/kokororin/Kotori.php/wiki/Router#callbacks)
    * [Using HTTP verbs in routes](https://github.com/kokororin/Kotori.php/wiki/Routing#using-http-verbs-in-routes)
 
+- [Middleware](https://github.com/kokororin/Kotori.php/wiki/Middleware)
+   * [Create a middleware](https://github.com/kokororin/Kotori.php/wiki/Middleware#create-a-middleware)
+
 - [Advanced](https://github.com/kokororin/Kotori.php/wiki/Advanced)
    * [Autoload](https://github.com/kokororin/Kotori.php/wiki/Advanced#autoload)
    * [Logging](https://github.com/kokororin/Kotori.php/wiki/Advanced#logging)

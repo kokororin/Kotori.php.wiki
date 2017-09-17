@@ -36,4 +36,4 @@ You can use `$this->config->get(YOUR_CONFIG_KEY)` to read the configuration in t
 | error_tpl  | Error Template         | NULL             |
 | url_route  | Routes                 | NULL              |
 | cache      | Cache driver             | ['adapter' => 'dummy'] |
-| session    | Session driver          |  ['adapter' => ''] |
+| session    | Session driver          |  ['adapter' => '', 'auto_start' => false] |

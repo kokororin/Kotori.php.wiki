@@ -43,6 +43,11 @@
    * [Callbacks](https://github.com/kokororin/Kotori.php/wiki/Router#callbacks)
    * [Using HTTP verbs in routes](https://github.com/kokororin/Kotori.php/wiki/Routing#using-http-verbs-in-routes)
 
+- [Facade](https://github.com/kokororin/Kotori.php/wiki/Facade)
+   * [What is a facade?](https://github.com/kokororin/Kotori.php/wiki/Facade#what-is-a-facade)
+   * [How to use](https://github.com/kokororin/Kotori.php/wiki/Facade#how-to-use)
+   * [Facade class reference](https://github.com/kokororin/Kotori.php/wiki/Facade#facade-class-reference)
+
 - [Middleware](https://github.com/kokororin/Kotori.php/wiki/Middleware)
    * [Create a middleware](https://github.com/kokororin/Kotori.php/wiki/Middleware#create-a-middleware)
 

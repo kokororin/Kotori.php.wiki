@@ -6,5 +6,6 @@
 - [View](https://github.com/kokororin/Kotori.php/wiki/View)
 - [Database](https://github.com/kokororin/Kotori.php/wiki/Database)
 - [Routing](https://github.com/kokororin/Kotori.php/wiki/Routing)
+- [Facade](https://github.com/kokororin/Kotori.php/wiki/Facade)
 - [Middleware](https://github.com/kokororin/Kotori.php/wiki/Middleware)
 - [Advanced](https://github.com/kokororin/Kotori.php/wiki/Advanced)

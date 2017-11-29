@@ -37,7 +37,7 @@ Below you will find every facade and its underlying class. The service container
 
 You can use DI in controllers.
 
-```
+```php
 namespace app\controllers;
 
 use Kotori\Core\Controller;

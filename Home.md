@@ -47,6 +47,7 @@
    * [What is a facade?](https://github.com/kokororin/Kotori.php/wiki/Facade#what-is-a-facade)
    * [How to use](https://github.com/kokororin/Kotori.php/wiki/Facade#how-to-use)
    * [Facade class reference](https://github.com/kokororin/Kotori.php/wiki/Facade#facade-class-reference)
+   * [Dependency Injection](https://github.com/kokororin/Kotori.php/wiki/Facade#dependency-injection)
 
 - [Middleware](https://github.com/kokororin/Kotori.php/wiki/Middleware)
    * [Create a middleware](https://github.com/kokororin/Kotori.php/wiki/Middleware#create-a-middleware)

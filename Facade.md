@@ -31,3 +31,24 @@ Below you will find every facade and its underlying class. The service container
 | Request    | Kotori\Http\Request   | request         |
 | Response   | Kotori\Http\Response  | response  |
 | Route      | Kotori\Http\Route     | route |
+
+
+### Dependency Injection
+
+You can use DI in controllers.
+
+```
+namespace app\controllers;
+
+use Kotori\Core\Controller;
+use Kotori\Http\Request;
+
+class Blog extends Controller {
+
+    public function index(Request $request)
+    {
+        echo $request->get('var');
+    }
+}
+
+```

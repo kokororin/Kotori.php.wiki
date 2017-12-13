@@ -41,7 +41,7 @@ A URL containing the segments blog/joe will be remapped to the "blogs" class and
 A URL with "product" as the first segment, and anything in the second will be remapped to the "catalog" class and the "product_lookup" method.
 
 ```
-'product/(([0-9]+)' => 'catalog/product_lookup_by_id/$1',
+'product/([0-9]+)' => 'catalog/product_lookup_by_id/$1',
 ```
 A URL with "product" as the first segment, and a number in the second will be remapped to the "catalog" class and the "product_lookup_by_id" method passing in the match as a variable to the function.
 

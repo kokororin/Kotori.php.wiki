@@ -36,7 +36,7 @@ A URL containing the word "journals" in the first segment will be remapped to th
 A URL containing the segments blog/joe will be remapped to the "blogs" class and the "users" method. The ID will be set to "34".
 
 ```
-'product/([^/]+)'] => 'catalog/product_lookup',
+'product/([^/]+)' => 'catalog/product_lookup',
 ```
 A URL with "product" as the first segment, and anything in the second will be remapped to the "catalog" class and the "product_lookup" method.
 

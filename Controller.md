@@ -115,7 +115,7 @@ Sorry, document is not ready.
 
 Let's first create a simple controller, open your text editor, create a new file and name it `Tools.php`, and then enter the following code:
 
-```
+```php
 namespace app\controllers;
 
 use Kotori\Core\Controller;
